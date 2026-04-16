@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monkey.Ssavr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="toast" id="toast"></div>
+    <!-- Navbar stars -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="simple">Monkey.</span>
+            <span class="savr">Go</span>
+        </div>
+        <!-- right side links -->
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Debug</a>
+            <a href="#">Support</a>
+        </div>
+    </nav>
+    <!-- ========================main================  -->
+    <div class="main">
+
+        <div class="toolbar">
+            <div class="toolbar-left">
+                <span>Star Typing! ✓</span>
+            </div>
+            <div class="toolbar-right">
+                <button onclick="copyText()">copy</button>
+                <button onclick="generateLink()">Links</button>
+                <button onclick="uploadFile()">Upload</button>
+                <button onclick="downloadText()">Download</button>
+                <!-- =============Dark Mode add =================== -->
+                <label class="toggle-label" title="Dark Mode">
+                    <input type="checkbox" id="darkToggleInput" onchange="toggleDark()">
+                    <span class="toggle-track">
+                        <span class="toggle-thumb"></span>
+                    </span>
+                    <span class="toggle-text" id="toggle-text">Dark Mode</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- TEXTAREA WRAP -->
+        <div class="textarea-wrap">
+            <textarea id="mainText" placeholder="Type here..." oninput="onType()"></textarea>
+            <span class="char-count" id="charCount">0 chars</span>
+        </div>
+
+        <!-- STATUS BAR -->
+        <div class="status-bar">
+            <span>
+                <span class="status-dot" id="statusDot">✓</span>
+                <span id="statusMsg">Ready</span>
+            </span>
+            <span id="timeAgo"></span>
+        </div>
+
+        <div class="discover">
+            <div class="discover-head" onclick="toggleDiscover()">Discover more ▾</div>
+            <div class="discover-item">WiFi Extender<span>›</span></div>
+            <div class="discover-item">Portable Wireless Hotspot<span>›<span></div>
+            <div class="discover-item">Home Network Installation<span>›<span></div>
+        </div>
+        <!-- SOCIAL BUTTONS -->
+        <div class="social-row">
+            <button class="fb-btn" onclick="showToast('shared on Facebook!')">Like . Share</button>
+            <button class="tw-btn" onclick="showToast('Tweeted!')">Follow . Tweet</button>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer>
+        © 2026 <a href="#">Monkey.Go</a>- share text and files across all devices.
+    </footer>
+    <!-- Link js -->
+    <script src="script.js"></script>
+</body>
+
+</html>
